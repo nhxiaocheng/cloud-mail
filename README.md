@@ -1,6 +1,6 @@
 # Mail Digest Automation
 
-This repository tracks the local mail-summary workflow configured in Codex.
+Daily Gmail + Outlook email digest with AI-powered summarization, powered by Codex.
 
 ## Current setup
 
@@ -27,6 +27,32 @@ The digest is posted back to the current Codex thread in Chinese.
 - Gmail weekly summary.
 - Gmail plus Outlook 30-day summary.
 - RedPocket-related Gmail message review.
+
+## Project files
+
+| File | Purpose |
+|---|---|
+| `SKILL.md` | Codex skill manifest — defines `$mailDigest` |
+| `mail_helper.py` | SMTP-based email sender (stdlib only, no deps) |
+| `.env.example` | Environment template (copy to `.env`) |
+| `config.example.txt` | Per-newsletter summarization rules (optional) |
+| `requirements.txt` | Python dependencies for AI + attachment parsing |
+| `.gitignore` | Prevents committing secrets/cache |
+
+## Setup (non-Codex fallback)
+
+```bash
+# Install deps
+pip install -r requirements.txt
+
+# Configure
+cp .env.example .env
+# Edit .env → add SMTP credentials + OpenAI API key
+
+# Optional: customize newsletter rules
+cp config.example.txt config.txt
+# Edit config.txt → add per-sender summarization instructions
+```
 
 ## Notes
 

@@ -1,0 +1,21 @@
+# Mail Digest — Newsletter Config (Optional)
+# Use this to customize summarization per newsletter sender.
+#
+# Format:
+#   NEWSLETTER: Display name shown in digest
+#   MATCH:      Partial match against sender email or subject (case-insensitive)
+#   INSTRUCTIONS: Tell the AI how to summarize this newsletter
+#
+# Separate entries with a blank line. Lines starting with # are comments.
+
+# NEWSLETTER: GitHub Changelog
+# MATCH: github.com
+# INSTRUCTIONS: Extract 3-5 key product updates. Include specific feature names. Skip boilerplate disclaimers.
+
+# NEWSLETTER: Microsoft Security
+# MATCH: microsoft.com
+# INSTRUCTIONS: List any security advisories, patches, or account actions required. For informational notices, note them briefly.
+
+# NEWSLETTER: RedPocket
+# MATCH: redpocket.com
+# INSTRUCTIONS: Check for billing dates, plan changes, usage alerts, or renewal notices. Highlight any action items.

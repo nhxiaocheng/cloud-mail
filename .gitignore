@@ -1,0 +1,28 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Environment secrets
+.env
+
+# Gmail OAuth credentials
+config/credentials.json
+config/token.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Digest output (temporary)
+/tmp/
+*.tmp
